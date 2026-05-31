@@ -1,0 +1,23 @@
+[
+  {
+    "name": "氢氧化钠",
+    "category": "碱",
+    "unit": "g",
+    "stock": 4500,
+    "price": 8
+  },
+  {
+    "name": "橄榄油",
+    "category": "油脂",
+    "unit": "g",
+    "stock": 8000,
+    "price": 2
+  },
+  {
+    "name": "玫瑰香精",
+    "category": "香精",
+    "unit": "g",
+    "stock": 450,
+    "price": 15
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "春季玫瑰皂",
+    "usage": [
+      {
+        "material_name": "氢氧化钠",
+        "amount": 500,
+        "price_per_unit": 8,
+        "subtotal": 4000
+      },
+      {
+        "material_name": "橄榄油",
+        "amount": 2000,
+        "price_per_unit": 2,
+        "subtotal": 4000
+      },
+      {
+        "material_name": "玫瑰香精",
+        "amount": 50,
+        "price_per_unit": 15,
+        "subtotal": 750
+      }
+    ],
+    "total": 8750
+  }
+]
